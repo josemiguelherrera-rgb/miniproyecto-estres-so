@@ -1,16 +1,15 @@
 import type { Metadata } from 'next';
+import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Monitor & Generador de Estrés - Univalle SO',
-  description: 'Simulador de carga HTTP y PostgreSQL en Next.js 14',
+  title: 'NOC Stress Lab • Univalle Sistemas Operativos',
+  description: 'Plataforma de Telemetría y Simulación de Estrés HTTP / PostgreSQL',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es">
-      <body style={{ margin: 0, fontFamily: 'system-ui, -apple-system, sans-serif', backgroundColor: '#0f172a', color: '#f8fafc' }}>
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
