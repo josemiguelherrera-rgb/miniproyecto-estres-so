@@ -1,0 +1,21 @@
+ state  | count 
+--------+-------
+        |     5
+ active |     4
+ idle   |     9
+(3 rows)
+
+ pid |     duration     | state  | wait_event_type |                                  left                                  
+-----+------------------+--------+-----------------+------------------------------------------------------------------------
+ 550 | 00:00:00.013869  | active | IO              |                                                                       +
+     |                  |        |                 |       INSERT INTO stress_items (category, payload, amount)            +
+     |                  |        |                 |       SELE
+ 543 | 00:00:00.007935  | active | LWLock          |                                                                       +
+     |                  |        |                 |       INSERT INTO stress_items (category, payload, amount)            +
+     |                  |        |                 |       SELE
+ 574 | 00:00:00         | active |                 | SELECT pid, now() - query_start AS duration, state, wait_event_type, l
+ 551 | -00:00:00.001788 | active |                 |                                                                       +
+     |                  |        |                 |       INSERT INTO stress_items (category, payload, amount)            +
+     |                  |        |                 |       SELE
+(4 rows)
+

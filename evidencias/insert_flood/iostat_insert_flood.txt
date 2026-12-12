@@ -1,0 +1,68 @@
+Linux 7.3.6-17-omarchy (omarchy) 	12/11/2026 	_x86_64_	(12 CPU)
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+           5.51    0.02    2.67    1.22    0.00   90.58
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+dm-0             9.48    369.09     0.00   0.00    1.92    38.94   37.74    756.95     0.00   0.00    1.92    20.06    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.09   0.54
+nvme0n1          7.76    375.19     2.00  20.45    1.31    48.33   26.71    762.33    11.09  29.33    1.08    28.54    0.00      0.00     0.00   0.00    0.00     0.00    0.82    1.76    0.04   0.49
+zram0            0.00      0.08     0.00   0.00    0.00    18.99    0.17      0.68     0.00   0.00    0.01     4.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.00   0.00
+
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+          34.50    0.59   18.82    4.89    0.00   41.20
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+dm-0             6.00    114.00     0.00   0.00    0.58    19.00 5087.00  55578.00     0.00   0.00    0.49    10.93    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    2.52  45.90
+nvme0n1          6.00    114.00     0.00   0.00    0.25    19.00 2913.50  55578.00  2173.50  42.73    0.30    19.08    0.00      0.00     0.00   0.00    0.00     0.00  208.50    0.78    1.03  42.25
+
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+          37.12    0.00   21.74    4.94    0.00   36.20
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+dm-0            75.50   1012.00     0.00   0.00    0.35    13.40 4776.00  51546.00     0.00   0.00    1.95    10.79    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    9.32  42.00
+nvme0n1         71.00   1012.00     4.50   5.96    0.26    14.25 2831.00  51546.00  1945.00  40.72    1.34    18.21    0.00      0.00     0.00   0.00    0.00     0.00  170.00    0.79    3.96  37.25
+zram0            0.00      0.00     0.00   0.00    0.00     0.00    1.50      6.00     0.00   0.00    0.00     4.00    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    0.00   0.00
+
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+          33.99    0.04   20.56    4.70    0.00   40.70
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+dm-0            12.50    200.00     0.00   0.00    0.28    16.00 4915.50  50718.00     0.00   0.00    0.30    10.32    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    1.49  41.25
+nvme0n1         12.50    200.00     0.00   0.00    0.24    16.00 3240.50  50718.00  1677.00  34.10    0.20    15.65    0.00      0.00     0.00   0.00    0.00     0.00  184.00    0.80    0.81  36.80
+
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+          35.14    0.00   21.26    4.74    0.00   38.87
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+dm-0             8.50    130.00     0.00   0.00    0.35    15.29 4935.50  52966.00     0.00   0.00    0.27    10.73    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    1.32  43.00
+nvme0n1          8.50    130.00     0.00   0.00    0.29    15.29 3435.50  52966.00  1498.00  30.36    0.20    15.42    0.00      0.00     0.00   0.00    0.00     0.00  182.50    0.81    0.84  38.80
+
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+          35.19    0.00   19.76    4.61    0.00   40.44
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+dm-0            10.50    168.00     0.00   0.00    0.24    16.00 4778.50  50690.00     0.00   0.00    0.30    10.61    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    1.45  40.20
+nvme0n1         10.50    168.00     0.00   0.00    0.24    16.00 3293.00  50690.00  1485.50  31.09    0.21    15.39    0.00      0.00     0.00   0.00    0.00     0.00  178.50    0.80    0.83  36.45
+
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+          33.54    0.00   19.92    4.70    0.00   41.84
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+dm-0            12.50    200.00     0.00   0.00    0.36    16.00 5345.50  56506.00     0.00   0.00    0.32    10.57    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    1.70  42.50
+nvme0n1         12.50    200.00     0.00   0.00    0.24    16.00 3362.50  56506.00  1983.00  37.10    0.21    16.80    0.00      0.00     0.00   0.00    0.00     0.00  182.50    0.79    0.85  39.20
+
+
+avg-cpu:  %user   %nice %system %iowait  %steal   %idle
+          37.12    0.00   21.37    4.86    0.00   36.66
+
+Device            r/s     rkB/s   rrqm/s  %rrqm r_await rareq-sz     w/s     wkB/s   wrqm/s  %wrqm w_await wareq-sz     d/s     dkB/s   drqm/s  %drqm d_await dareq-sz     f/s f_await  aqu-sz  %util
+dm-0            48.00    930.00     0.00   0.00    1.91    19.38 4600.50  54850.00     0.00   0.00    0.31    11.92    0.00      0.00     0.00   0.00    0.00     0.00    0.00    0.00    1.50  45.85
+nvme0n1         39.00    930.00     9.00  18.75    0.77    23.85 3306.00  54850.00  1294.50  28.14    0.22    16.59    0.00      0.00     0.00   0.00    0.00     0.00  207.50    0.82    0.92  40.90
+
+

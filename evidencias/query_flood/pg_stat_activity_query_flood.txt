@@ -1,0 +1,27 @@
+ state  | count 
+--------+-------
+        |     5
+ active |     5
+ idle   |     8
+(3 rows)
+
+ pid |    duration     | state  | wait_event_type |                                  left                                  
+-----+-----------------+--------+-----------------+------------------------------------------------------------------------
+ 547 | 00:00:00.012684 | active |                 |                                                                       +
+     |                 |        |                 |       SELECT                                                          +
+     |                 |        |                 |         i.category,                                                   +
+     |                 |        |                 |         COUNT(*) AS total_items,                                      +
+     |                 |        |                 |    
+ 542 | 00:00:00.005451 | active |                 |                                                                       +
+     |                 |        |                 |       SELECT                                                          +
+     |                 |        |                 |         i.category,                                                   +
+     |                 |        |                 |         COUNT(*) AS total_items,                                      +
+     |                 |        |                 |    
+ 552 | 00:00:00.002135 | active |                 |                                                                       +
+     |                 |        |                 |       SELECT                                                          +
+     |                 |        |                 |         i.category,                                                   +
+     |                 |        |                 |         COUNT(*) AS total_items,                                      +
+     |                 |        |                 |    
+ 559 | 00:00:00        | active |                 | SELECT pid, now() - query_start AS duration, state, wait_event_type, l
+(4 rows)
+

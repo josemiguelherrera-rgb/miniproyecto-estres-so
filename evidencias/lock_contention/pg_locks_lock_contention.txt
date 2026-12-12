@@ -1,0 +1,13 @@
+ pid |   relation   |        mode         | granted 
+-----+--------------+---------------------+---------
+ 547 | stress_locks | AccessExclusiveLock | f
+ 584 | stress_locks | AccessExclusiveLock | f
+ 512 | stress_locks | AccessExclusiveLock | f
+ 583 | stress_locks | AccessExclusiveLock | f
+ 550 | stress_locks | AccessExclusiveLock | f
+ 543 | stress_locks | AccessExclusiveLock | f
+ 545 |              | ShareLock           | f
+ 548 | stress_locks | AccessExclusiveLock | f
+ 552 | stress_locks | AccessExclusiveLock | f
+(9 rows)
+

@@ -1,0 +1,21 @@
+--- Muestra 1 (21:10:12) ---
+NAME          CPU %     MEM USAGE / LIMIT     MEM %     BLOCK I/O         NET I/O
+mp_jupyter    0.00%     72.76MiB / 15.33GiB   0.46%     106MB / 0B        2.31kB / 126B
+mp_pgadmin    0.01%     60.28MiB / 15.33GiB   0.38%     153MB / 504MB     7.78kB / 8.94kB
+mp_nextjs     0.00%     28.18MiB / 15.33GiB   0.18%     15.6MB / 21.1MB   33.5MB / 24.8MB
+mp_postgres   0.00%     118.7MiB / 15.33GiB   0.76%     335MB / 1.63GB    7.68MB / 16.4MB
+
+--- Muestra 2 (21:10:18) ---
+NAME          CPU %     MEM USAGE / LIMIT     MEM %     BLOCK I/O         NET I/O
+mp_jupyter    0.00%     72.74MiB / 15.33GiB   0.46%     106MB / 0B        2.31kB / 126B
+mp_pgadmin    0.02%     60.28MiB / 15.33GiB   0.38%     153MB / 504MB     7.78kB / 8.94kB
+mp_nextjs     0.00%     28.77MiB / 15.33GiB   0.18%     15.6MB / 21.1MB   33.5MB / 24.8MB
+mp_postgres   0.00%     120.7MiB / 15.33GiB   0.77%     335MB / 1.63GB    7.68MB / 16.4MB
+
+--- Muestra 3 (21:10:25) ---
+NAME          CPU %     MEM USAGE / LIMIT     MEM %     BLOCK I/O         NET I/O
+mp_jupyter    11.34%    72.88MiB / 15.33GiB   0.46%     106MB / 0B        2.31kB / 126B
+mp_pgadmin    0.02%     60.28MiB / 15.33GiB   0.38%     153MB / 504MB     7.78kB / 8.94kB
+mp_nextjs     0.00%     29.05MiB / 15.33GiB   0.18%     15.6MB / 21.1MB   33.5MB / 24.8MB
+mp_postgres   0.00%     120.9MiB / 15.33GiB   0.77%     335MB / 1.63GB    7.68MB / 16.4MB
+
