@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import fs from 'fs';
 import os from 'os';
 import { pool, ensureSchema } from '@/lib/db';
 
@@ -46,17 +47,35 @@ function sampleCpuPercent(): number {
 }
 
 /**
+ * Lee `MemAvailable` desde `/proc/meminfo` en Linux para reflejar con precisión la memoria
+ * realmente disponible (descontando caché de páginas recuperable). Si no está disponible,
+ * recurre a `os.freemem()`.
+ */
+function getAvailableMemoryBytes(): number {
+  try {
+    const meminfo = fs.readFileSync('/proc/meminfo', 'utf8');
+    const match = meminfo.match(/^MemAvailable:\s+(\d+)\s+kB$/m);
+    if (match) {
+      return Number(match[1]) * 1024;
+    }
+  } catch {
+    // Entornos sin /proc/meminfo usan el fallback estándar de Node.js.
+  }
+  return os.freemem();
+}
+
+/**
  * GET /api/metrics
  * Expone métricas en tiempo real para el dashboard:
  * - Uso de CPU% instantáneo y Load Average (1 min).
- * - Memoria RAM usada/total y porcentaje.
+ * - Memoria RAM usada/total (basada en `MemAvailable` en Linux) y porcentaje.
  * - Estado de conexiones en `pg_stat_activity` (activas, en espera de lock, inactivas)
  *   y conteo de bloqueos pendientes en `pg_locks`.
  */
 export async function GET() {
   const totalMem = os.totalmem();
-  const freeMem = os.freemem();
-  const usedMem = totalMem - freeMem;
+  const availMem = getAvailableMemoryBytes();
+  const usedMem = Math.max(0, totalMem - availMem);
   const ramPercent = Math.round((usedMem / totalMem) * 1000) / 10;
 
   const loadAvg = os.loadavg()[0];

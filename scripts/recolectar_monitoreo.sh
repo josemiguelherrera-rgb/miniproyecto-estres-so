@@ -24,13 +24,12 @@ mkdir -p "$OUT_DIR"
 echo "=== Recolectando evidencias para escenario: $ESCENARIO ($MUESTRAS muestras cada 2s) ==="
 echo "Inicio: $(date '+%Y-%m-%d %H:%M:%S')" | tee "$OUT_DIR/timestamps.txt"
 
-# Snapshot inicial de docker stats y PostgreSQL
-docker ps --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}' > "$OUT_DIR/docker_ps.txt"
-docker stats --no-stream > "$OUT_DIR/docker_stats_inicio.txt"
+# Snapshot inicial de docker stats y PostgreSQL (mismo esquema de nombres que evidencias/)
+docker ps --format 'table {{.Names}}\t{{.Status}}\t{{.Ports}}' > "$OUT_DIR/docker_ps_${ESCENARIO}.txt"
 
-docker exec mp_postgres psql -U admin -d estres_db -c "SELECT state, count(*) FROM pg_stat_activity GROUP BY state;" > "$OUT_DIR/pg_stat_activity.txt" 2>&1 || true
-docker exec mp_postgres psql -U admin -d estres_db -c "SELECT pid, now() - query_start AS duration, state, wait_event_type, left(query, 80) FROM pg_stat_activity WHERE state != 'idle' ORDER BY duration DESC;" >> "$OUT_DIR/pg_stat_activity.txt" 2>&1 || true
-docker exec mp_postgres psql -U admin -d estres_db -c "SELECT pid, relation::regclass, mode, granted FROM pg_locks WHERE NOT granted;" > "$OUT_DIR/pg_locks.txt" 2>&1 || true
+docker exec mp_postgres psql -U admin -d estres_db -c "SELECT state, count(*) FROM pg_stat_activity GROUP BY state;" > "$OUT_DIR/pg_stat_activity_${ESCENARIO}.txt" 2>&1 || true
+docker exec mp_postgres psql -U admin -d estres_db -c "SELECT pid, now() - query_start AS duration, state, wait_event_type, left(query, 80) FROM pg_stat_activity WHERE state != 'idle' ORDER BY duration DESC;" >> "$OUT_DIR/pg_stat_activity_${ESCENARIO}.txt" 2>&1 || true
+docker exec mp_postgres psql -U admin -d estres_db -c "SELECT pid, relation::regclass, mode, granted FROM pg_locks WHERE NOT granted;" > "$OUT_DIR/pg_locks_${ESCENARIO}.txt" 2>&1 || true
 
 # Captura en paralelo de vmstat (y iostat si está disponible)
 vmstat -t 2 "$MUESTRAS" > "$OUT_DIR/vmstat_${ESCENARIO}.txt" &

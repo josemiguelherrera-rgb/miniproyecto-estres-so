@@ -223,7 +223,7 @@ export default function StressDashboard() {
             Univalle NOC • Servidor Bajo Estrés
           </h1>
           <p style={{ margin: '4px 0 0', color: '#94a3b8', fontSize: '0.88rem' }}>
-            Sistemas Operativos (Sede Tuluá) • Jose Miguel Herrera & Emerson Erney Cuaran
+            Sistemas Operativos (Sede Tuluá) • Emerson Erney Cuarán Lagos & Jose Miguel Herrera Murillo
           </p>
         </div>
 
